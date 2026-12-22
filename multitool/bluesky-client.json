@@ -1,0 +1,12 @@
+{
+  "client_id": "https://parthiyer.com/multitool/bluesky-client.json",
+  "client_name": "Multitool",
+  "client_uri": "https://parthiyer.com",
+  "application_type": "native",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "redirect_uris": ["com.parthiyer:/multitool/bluesky"],
+  "scope": "atproto transition:generic",
+  "token_endpoint_auth_method": "none",
+  "dpop_bound_access_tokens": true
+}
